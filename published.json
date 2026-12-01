@@ -3067,5 +3067,65 @@
     "summary": "NVIDIA has released AutoFA, an open-source toolkit that analyzes AI model failures by categorizing failure modes and providing actionable insights. It uses a taxonomy classification and a judge to identify causes and suggest fixes. The tool moves beyond aggregate scores to show why and how models fail.",
     "title": "NVIDIA releases AutoFA, a toolkit for targeted AI failure analysis",
     "why_it_matters": "It helps developers understand specific failure reasons, allowing them to target fixes and improve AI reliability."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-11-30T22:07:30+00:00",
+    "reason": "The article reports new Chinese export rules that could affect US robotics companies, a clear policy update.",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+    "status": "official",
+    "summary": "China’s Ministry of Commerce announced new export controls on robotics hardware and software, effective December 29, 2026. The rules cover heavy robots, those with advanced communication or extreme environment capabilities, and key components like integrated joints. They also require licenses for any export of these technologies.",
+    "title": "China’s new export rules could restrict US access to robotics hardware",
+    "why_it_matters": "US tech firms that rely on Chinese-made robotics parts, such as Tesla’s Optimus robot, may face supply chain disruptions. The restrictions could slow the development of advanced robotics in the US."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-11-30T20:13:36+00:00",
+    "reason": "Official announcement of new AI productivity apps",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+    "status": "official",
+    "summary": "Amazon announced Quick Docs, Quick Sheets, and Quick Slides, part of its AWS Quick suite. The apps use AI agents that can edit documents, track changes, and suggest updates. They will be previewed in December and January, and require an AWS Quick subscription starting at $3 per user per month.",
+    "title": "Amazon launches AI‑powered word, spreadsheet, and slide apps for businesses",
+    "why_it_matters": "The AI agents help keep business documents current and reduce manual work, boosting productivity for teams."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-11-30T17:22:08+00:00",
+    "reason": "Real news about a company delaying model training for safety",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+    "status": "official",
+    "summary": "Anthropic has postponed the pretraining of its next AI model by six weeks, moving the start from November to January. The company says the delay is to fix newly identified security issues, replace third‑party dependencies with internal code, and strengthen alignment and safeguards. Over 100 employees have shifted from training to safety work, and the release could be pushed further if goals aren’t met.",
+    "title": "Anthropic delays model training to address safety concerns",
+    "why_it_matters": "The move shows that AI companies are taking safety seriously and may slow the rapid release cycle that has become common in the industry."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-11-30T16:17:39+00:00",
+    "reason": "New open model suite announced by AllenAI",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/olmicro",
+    "status": "official",
+    "summary": "AllenAI released Olmicro, a family of five open base language models from 275 million to 2.7 billion parameters. The models use a hybrid architecture that mixes recurrent and attention layers, support up to 64 k‑token context, and come with full training code, data, and 1,707 intermediate checkpoints. The release is part of AllenAI’s Beyond the Model series to promote transparency and low‑compute research.",
+    "title": "AllenAI launches Olmicro, a set of small open hybrid language models",
+    "why_it_matters": "Researchers and developers can study and adapt modern language models on modest hardware, experiment with training techniques, and build applications without needing large compute resources."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-11-30T15:10:01+00:00",
+    "reason": "New model release from IBM announced on Hugging Face",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "status": "official",
+    "summary": "IBM’s Docling team has released Granite Docling V2, two compact open models that turn any page into a structured document in one step. The 2B model offers the highest accuracy across ten benchmarks, while the 500M model delivers similar accuracy at higher speed. Both models output DocLang, an open format that preserves layout, and can be converted to Markdown, HTML or JSON.",
+    "title": "IBM releases Granite Docling V2, compact vision‑language models for document conversion",
+    "why_it_matters": "The models keep tables, formulas, images and reading order intact, making it easier to search, retrieve‑augmented generation and build AI agents that understand documents as they appear."
   }
 ]
