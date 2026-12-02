@@ -3127,5 +3127,53 @@
     "summary": "IBM’s Docling team has released Granite Docling V2, two compact open models that turn any page into a structured document in one step. The 2B model offers the highest accuracy across ten benchmarks, while the 500M model delivers similar accuracy at higher speed. Both models output DocLang, an open format that preserves layout, and can be converted to Markdown, HTML or JSON.",
     "title": "IBM releases Granite Docling V2, compact vision‑language models for document conversion",
     "why_it_matters": "The models keep tables, formulas, images and reading order intact, making it easier to search, retrieve‑augmented generation and build AI agents that understand documents as they appear."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-01T19:17:08+00:00",
+    "reason": "The article reports a new research paper with technical findings",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+    "status": "reported",
+    "summary": "Anthropic’s research paper describes a theoretical attack on MLWE-based post‑quantum cryptography. The attack uses a quasi‑polynomial‑time quantum algorithm, but the required resources are far beyond current or near‑future capability, making it impractical. The paper suggests that the hardness of MLWE, which underpins standards like ML‑KEM and ML‑DSA, may be weaker than previously believed.",
+    "title": "Anthropic’s encryption paper shows MLWE may be less secure than thought",
+    "why_it_matters": "If MLWE‑based schemes are less secure, the post‑quantum standards that rely on them could need revision, affecting the security of many future systems."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-01T17:01:46+00:00",
+    "reason": "Official announcement of a new AI model with clear details",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "status": "official",
+    "summary": "DeepMind has launched CellGemma, a lightweight foundation model that predicts how human cells react to medicines, cytokines, CRISPR edits, and real‑world treatments. Trained on 564 million cell states, it can run on a single GPU and help researchers virtually screen thousands of drugs and gene targets. In lab tests, CellGemma identified drugs that make resistant tumor cells more sensitive to CAR‑T immunotherapy.",
+    "title": "DeepMind releases CellGemma, a model that predicts how cells respond to drugs",
+    "why_it_matters": "Scientists can test many treatment ideas quickly and cheaply, speeding discovery of new cancer therapies. The model may help find drugs that work where current treatments fail."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-01T16:58:29+00:00",
+    "reason": "Official announcement of new tools for scientific literature curation",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "status": "official",
+    "summary": "DeepMind has added two new customizations to its Antigravity science workbench: a Dataset Curator that pulls quantitative and qualitative data from PDFs, figures, and supplements, and a Citation Checker that verifies references and checks that cited text supports claims. Both tools link extracted data back to the source for provenance and are available through the Scientific Literature plugin.",
+    "title": "DeepMind releases dataset curator and citation checker in Antigravity",
+    "why_it_matters": "Researchers can spend less time manually extracting data and checking citations, speeding up experiments and improving the reliability of scientific work."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-01T15:56:55+00:00",
+    "reason": "New open research agent and framework announced",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+    "status": "official",
+    "summary": "AllenAI has released DR Tulu 2, a 4‑billion‑parameter research agent that outperforms other open agents on most benchmarks. It also introduces DR‑Anything, a framework that builds simulated search environments for training, cutting web‑search costs and allowing researchers to design custom training data.",
+    "title": "AllenAI releases DR Tulu 2, a new open deep research agent",
+    "why_it_matters": "The new agent can answer complex research questions better than previous open models, and the training framework lets developers create cheaper, private training setups."
   }
 ]
