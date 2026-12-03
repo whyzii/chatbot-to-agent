@@ -3175,5 +3175,53 @@
     "summary": "AllenAI has released DR Tulu 2, a 4‑billion‑parameter research agent that outperforms other open agents on most benchmarks. It also introduces DR‑Anything, a framework that builds simulated search environments for training, cutting web‑search costs and allowing researchers to design custom training data.",
     "title": "AllenAI releases DR Tulu 2, a new open deep research agent",
     "why_it_matters": "The new agent can answer complex research questions better than previous open models, and the training framework lets developers create cheaper, private training setups."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-02T19:21:36+00:00",
+    "reason": "Google announced new Gemini 4 Live models with speed improvements",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+    "status": "official",
+    "summary": "Google has launched Gemini 4 Live and Gemini 4 Live Translate, replacing the older Gemini 3.8 Live and Gemini 3.5 Live Translate. The new models are more than three times faster for the Live version, with first replies in 0.39 seconds, and the Translate version is almost twice as fast, cutting initial wait time to 1.83 seconds.",
+    "title": "Google releases faster Gemini 4 Live and Gemini 4 Live Translate models",
+    "why_it_matters": "The speed boost makes voice‑based AI more responsive, improving user experience in apps, devices, and real‑time translation."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-02T15:59:23+00:00",
+    "reason": "Official release of a new open visual web agent with reinforcement learning",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "status": "official",
+    "summary": "AllenAI released MolmoWeb 2, a family of visual web agents that can perform long‑horizon browsing tasks. The models come in three sizes (4B to 27B) with weights, training data, and code. Using reinforcement learning on live websites, the 27B model achieved 46.0% perfect task completion on the Odysseys benchmark and 95.5% refusal rate on harmful requests.",
+    "title": "MolmoWeb 2: An open visual web agent that learns through reinforcement learning",
+    "why_it_matters": "It gives developers an open, high‑performing agent they can adapt to new sites, and shows how reinforcement learning can improve web‑browsing AI."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-02T15:06:47+00:00",
+    "reason": "The article announces a new multilingual benchmark extension, providing clear facts and official source.",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "status": "official",
+    "summary": "ServiceNow AI released EVA-Multilingual, an extension of the EVA-Bench voice‑agent benchmark. It adds 213 enterprise scenarios in nine languages (English, French, Spanish, Italian, German, Dutch, Japanese, Korean, Hindi) and introduces language‑aware metrics for entity recognition, grammatical agreement, and cross‑language boundaries.",
+    "title": "EVA-Bench expands to 9 languages with 213 new scenarios",
+    "why_it_matters": "Multilingual voice agents are common in global businesses. This benchmark lets developers test how well agents handle language‑specific errors, improving user experience for non‑English callers."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-02T00:00:00+00:00",
+    "reason": "The article reports a new benchmark added to a public leaderboard, which is newsworthy.",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/voice-code-bench",
+    "status": "official",
+    "summary": "Voice Code Bench, a benchmark that measures errors on critical entities in voice transcripts, has joined Hugging Face’s Open ASR Leaderboard. The benchmark contains 300 English workplace clips with 1,482 annotated values and reports both Word Error Rate (WER) and Critical Token Entity Match. Results show that models with similar WER can differ by over 8 percentage points in entity accuracy.",
+    "title": "Voice Code Bench added to Open ASR Leaderboard",
+    "why_it_matters": "Voice applications that act on spoken commands need exact values. This benchmark lets developers see how well models preserve those values, beyond overall WER."
   }
 ]
