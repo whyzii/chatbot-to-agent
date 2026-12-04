@@ -3307,5 +3307,29 @@
     "summary": "Tether AI Research released VisionPsy2, a family of two multimodal models – VisionPsy2‑850M and VisionPsy2‑490M – that run on phones with low memory and fast response. The 850M version scores 69.30 on 26 benchmarks, beating larger models, while the 490M version keeps most of that performance in only 490 million parameters.",
     "title": "VisionPsy2: A new sub‑1B on‑device vision‑language model",
     "why_it_matters": "It lets smartphones and other edge devices perform advanced vision‑language tasks locally, keeping data private and reducing latency."
+  },
+  {
+    "category": "Industry and funding",
+    "decision": "publish",
+    "published": "2026-12-04T16:00:00+00:00",
+    "reason": "Official announcement of partnership",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+    "status": "official",
+    "summary": "OpenAI announced a statewide agreement that gives California state and local government employees access to its AI tools, including ChatGPT Enterprise, with no monthly platform fee per user and a 50% discount on usage. The deal aims to help public servants reduce administrative tasks and improve services for the state’s nearly 40 million residents.",
+    "title": "OpenAI partners with California government to provide AI tools",
+    "why_it_matters": "It could speed up government processes and make public services more responsive and accessible to Californians."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-04T15:30:06+00:00",
+    "reason": "New compact robot AI model announced with performance details",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "status": "official",
+    "summary": "Multiverse Computing CAI released Ash, a Vision‑Language‑Action model built from the open‑source π0.5. Ash comes in two versions, Ash‑Droid and Ash‑Libero, each about 60% smaller, using half the memory and running 40‑50% faster while scoring higher on public benchmarks. The models fit on off‑the‑shelf edge computers that the original could not run on.",
+    "title": "Ash: a compact robot AI model for edge devices",
+    "why_it_matters": "Running AI directly on a robot’s onboard computer cuts latency and removes the need for a cloud connection, making robots more reliable and responsive in real‑world settings."
   }
 ]
