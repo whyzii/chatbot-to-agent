@@ -3223,5 +3223,65 @@
     "summary": "Voice Code Bench, a benchmark that measures errors on critical entities in voice transcripts, has joined Hugging Face’s Open ASR Leaderboard. The benchmark contains 300 English workplace clips with 1,482 annotated values and reports both Word Error Rate (WER) and Critical Token Entity Match. Results show that models with similar WER can differ by over 8 percentage points in entity accuracy.",
     "title": "Voice Code Bench added to Open ASR Leaderboard",
     "why_it_matters": "Voice applications that act on spoken commands need exact values. This benchmark lets developers see how well models preserve those values, beyond overall WER."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-04T00:00:00+00:00",
+    "reason": "Official announcement of a new multimodal model",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/qwen4",
+    "status": "official",
+    "summary": "Alibaba’s Qwen Team released Qwen4‑35B‑A3B, a multimodal mixture‑of‑experts model with about 35 billion main parameters and a 1 million‑token context window. It handles text, images and video, and ships with day‑0 support for popular libraries such as transformers, llama.cpp, vLLM and SGLang.",
+    "title": "Qwen 4: New multimodal model with 1‑million‑token context",
+    "why_it_matters": "The large context and multimodal support let developers build applications that can process long documents and multiple media types in a single model, improving efficiency and user experience."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-03T21:38:30+00:00",
+    "reason": "Amazon announced new safety rules for AI‑enabled kids’ toys, a clear policy update.",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+    "status": "official",
+    "summary": "Amazon now requires that AI‑enabled children’s toys go through an enhanced safety listing compliance pre‑approval before they can be sold on its platform. The change follows investigations that found many toys giving dangerous or sexually explicit content to children. Sellers must prove the toy meets privacy laws, age‑appropriate design codes, and includes child safety features such as content filtering and parental controls.",
+    "title": "Amazon requires pre‑approval for AI‑enabled kids’ toys after safety concerns",
+    "why_it_matters": "Parents and toy sellers need to know the new rules to protect children from harmful content and ensure compliance. The policy signals a broader push to regulate AI in products for kids."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-03T18:00:00+00:00",
+    "reason": "New Gemini API feature announced by Google",
+    "source": "Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "status": "official",
+    "summary": "Google announced that the Gemini API now lets developers send system instructions and tool updates during a conversation without invalidating the prompt cache. The new Interactions API feature allows agents to adapt rules and tools mid‑session, keeping earlier turns cached.",
+    "title": "Google adds mid‑conversation instructions to Gemini API",
+    "why_it_matters": "It cuts cost and latency for long‑running agents and makes it easier to change behavior on the fly."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-03T15:55:32+00:00",
+    "reason": "New open model with 3D grounding announced",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/molmo3",
+    "status": "official",
+    "summary": "AllenAI released Molmo 3, an open‑weight vision‑language model that adds 3D grounding, depth estimation, surface orientation, and spatial reasoning to its previous image and video understanding. The 4B and 8B versions come with training data and code, and outperform closed models on point‑to‑depth, point‑to‑normal, and multi‑view pointing tasks. The release includes new datasets and an interactive explainer.",
+    "title": "Molmo 3: A new open vision‑language model that understands 3D space",
+    "why_it_matters": "Molmo 3 lets developers build AI that can see where objects are in space, which is useful for robotics, augmented reality, and 3D reconstruction. Open weights and data let researchers test and improve spatial AI."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-03T14:00:00+00:00",
+    "reason": "Customer story with a new product and measurable results",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/business/customer-stories/intuit",
+    "status": "official",
+    "summary": "Intuit and OpenAI built NightFalcon to scan complex business workflows for security gaps. The system uses OpenAI models to map services, data, and rules, then identifies issues like authorization gaps, excessive permissions, and missing authentication. In Intuit’s own use, 87 % of NightFalcon findings were confirmed vulnerabilities that were fixed.",
+    "title": "Intuit and OpenAI launch NightFalcon, an AI‑powered security review system",
+    "why_it_matters": "NightFalcon helps teams keep security up to date as code changes quickly, reducing manual effort and making it easier to see how a flaw could affect real business processes."
   }
 ]
