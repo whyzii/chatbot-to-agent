@@ -3331,5 +3331,17 @@
     "summary": "Multiverse Computing CAI released Ash, a Vision‑Language‑Action model built from the open‑source π0.5. Ash comes in two versions, Ash‑Droid and Ash‑Libero, each about 60% smaller, using half the memory and running 40‑50% faster while scoring higher on public benchmarks. The models fit on off‑the‑shelf edge computers that the original could not run on.",
     "title": "Ash: a compact robot AI model for edge devices",
     "why_it_matters": "Running AI directly on a robot’s onboard computer cuts latency and removes the need for a cloud connection, making robots more reliable and responsive in real‑world settings."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-05T09:00:00+00:00",
+    "reason": "Official joint statement from OpenAI and Anthropic about cryptography findings and policy actions",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "status": "official",
+    "summary": "OpenAI and Anthropic researchers found known weaknesses in some internet cryptography while testing unreleased models. The weaknesses do not affect NIST post‑quantum standards. They reported the findings to the US government and are working with it to accelerate the move to post‑quantum cryptography, aiming to migrate their own systems by early 2027. They have tightened security around their models.",
+    "title": "OpenAI and Anthropic report cryptography weaknesses and push for post‑quantum standards",
+    "why_it_matters": "It shows AI labs are actively testing cryptographic systems and collaborating with government to improve security, reassuring that current cryptography remains safe while highlighting the need to adopt post‑quantum standards."
   }
 ]
