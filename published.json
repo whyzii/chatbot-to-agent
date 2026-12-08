@@ -3355,5 +3355,65 @@
     "summary": "Hugging Face announced a new training recipe that lets users add small adapter weights to open‑weight language models, improving their performance on specific harnesses like Terminal‑Bench and Hermes Agent. The adapters reduce token usage and tool calls, and can be merged into the base model for easier deployment. Community members can already download ~200 published runs and try the recipe themselves.",
     "title": "Hugging Face releases recipe to train adapters that boost open‑weight models on harnesses",
     "why_it_matters": "The recipe makes it easier for developers to adapt free models to the tools they use, improving efficiency and accuracy without needing to retrain the whole model."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-08T17:00:00+00:00",
+    "reason": "Official announcement of a new image model",
+    "source": "Google AI",
+    "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "status": "official",
+    "summary": "Google announced Nano Banana 3, its most precise image model, now available globally in Google Search. The model lets users create and edit images directly in Search, offering better instruction following, character consistency, real‑world knowledge, and transparent background support.",
+    "title": "Google releases Nano Banana 3 image model for Search",
+    "why_it_matters": "Users can generate or refine images on the fly while searching, making visual content creation faster and more accurate."
+  },
+  {
+    "category": "Industry and funding",
+    "decision": "publish",
+    "published": "2026-12-08T17:53:05+00:00",
+    "reason": "The article reports a new industry impact with clear facts",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+    "status": "reported",
+    "summary": "A report says that the shortage of chips needed for cars will push new car prices up by about $300 in 2027. Automakers are fighting with big tech companies for chips, especially memory chips, and some factories have had to pause production. Chip makers are shifting production to AI data centers, which pay much higher prices.",
+    "title": "Car prices could rise $300 in 2027 because AI data centers are using most chips",
+    "why_it_matters": "People buying cars may pay more, showing how AI growth can affect everyday products and supply chains."
+  },
+  {
+    "category": "Industry and funding",
+    "decision": "publish",
+    "published": "2026-12-08T05:00:00+00:00",
+    "reason": "The article reports a confirmed partnership between Millennium and OpenAI, an official announcement from OpenAI.",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/millennium-expands-openai-access",
+    "status": "official",
+    "summary": "Millennium, a global alternative investment firm, has entered a multiyear agreement with OpenAI to broaden access to ChatGPT, Codex and other OpenAI models. The deal builds on Millennium’s early adoption of GPT‑6 Astra and GPT‑6.2 Sol, and will involve OpenAI engineers working with Millennium’s teams to find new applications. The partnership follows similar agreements with other financial institutions.",
+    "title": "Millennium signs multiyear deal to expand use of OpenAI models",
+    "why_it_matters": "Financial firms are increasingly using AI for research and analysis. This deal shows how investment firms are investing in AI tools to stay competitive."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-08T08:00:00+00:00",
+    "reason": "Customer story with concrete use of OpenAI tools",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "status": "official",
+    "summary": "Perplexity builds its AI search platform, called Computer, using OpenAI’s Codex for coding tasks and GPT‑6 models for content creation. The company also uses Daybreak to scan its systems for security issues. Engineers run Codex on remote instances and even generate pull requests from Slack, while Daybreak helps spot cross‑system vulnerabilities.",
+    "title": "Perplexity uses OpenAI’s Codex and Daybreak to build and secure its AI search platform",
+    "why_it_matters": "It shows how AI tools can speed up software development and improve security, useful for developers and businesses that rely on AI-powered workflows."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-07T14:27:44+00:00",
+    "reason": "New policy to remove AI-generated songs",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+    "status": "official",
+    "summary": "Tidal will delete about 29 million tracks it identifies as fully AI‑generated, starting Dec 9. The move follows a rise in AI‑created music that was flooding the platform and confusing listeners.",
+    "title": "Tidal to remove 29 million AI-generated songs from its catalog",
+    "why_it_matters": "Listeners can avoid AI music and the platform signals it is policing synthetic content. It shows how streaming services are handling AI‑generated media."
   }
 ]
