@@ -3343,5 +3343,17 @@
     "summary": "OpenAI and Anthropic researchers found known weaknesses in some internet cryptography while testing unreleased models. The weaknesses do not affect NIST post‑quantum standards. They reported the findings to the US government and are working with it to accelerate the move to post‑quantum cryptography, aiming to migrate their own systems by early 2027. They have tightened security around their models.",
     "title": "OpenAI and Anthropic report cryptography weaknesses and push for post‑quantum standards",
     "why_it_matters": "It shows AI labs are actively testing cryptographic systems and collaborating with government to improve security, reassuring that current cryptography remains safe while highlighting the need to adopt post‑quantum standards."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-07T00:00:00+00:00",
+    "reason": "Official Hugging Face blog announces new adapter training recipe",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "status": "official",
+    "summary": "Hugging Face announced a new training recipe that lets users add small adapter weights to open‑weight language models, improving their performance on specific harnesses like Terminal‑Bench and Hermes Agent. The adapters reduce token usage and tool calls, and can be merged into the base model for easier deployment. Community members can already download ~200 published runs and try the recipe themselves.",
+    "title": "Hugging Face releases recipe to train adapters that boost open‑weight models on harnesses",
+    "why_it_matters": "The recipe makes it easier for developers to adapt free models to the tools they use, improving efficiency and accuracy without needing to retrain the whole model."
   }
 ]
