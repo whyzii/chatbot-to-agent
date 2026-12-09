@@ -3415,5 +3415,53 @@
     "summary": "Tidal will delete about 29 million tracks it identifies as fully AI‑generated, starting Dec 9. The move follows a rise in AI‑created music that was flooding the platform and confusing listeners.",
     "title": "Tidal to remove 29 million AI-generated songs from its catalog",
     "why_it_matters": "Listeners can avoid AI music and the platform signals it is policing synthetic content. It shows how streaming services are handling AI‑generated media."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-08T20:06:21+00:00",
+    "reason": "new model release with official announcement",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/specter3",
+    "status": "official",
+    "summary": "AllenAI released SPECTER3, a family of embedding models that turn scientific papers and patents into numerical vectors for improved search. The release includes four models from 270 million to 4 billion parameters, training data, and evaluation code, plus SPECTER‑Bench, a set of datasets and tasks for training and testing scientific search systems.",
+    "title": "SPECTER3: New Embedding Models for Scientific and Patent Search",
+    "why_it_matters": "Better embeddings make search results more relevant for researchers and patent analysts, helping them find evidence faster. The models and benchmarks also give developers tools to build and evaluate more accurate search tools."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-08T19:22:29+00:00",
+    "reason": "The article reports a real lawsuit involving AI and copyright, which is newsworthy.",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+    "status": "reported",
+    "summary": "The New York Times filed a lawsuit against SpaceX, claiming that its chatbot Grok was designed to copy breaking news in real time and reconstruct articles to keep users on X. The suit alleges that Grok bypasses paywalls, reproduces Times content verbatim, and violates copyright law.",
+    "title": "NYT sues SpaceX over Grok’s alleged real‑time news theft",
+    "why_it_matters": "The case raises questions about how AI can use copyrighted news content and the legal limits of real‑time content generation."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-08T18:00:00+00:00",
+    "reason": "Official announcement from OpenAI about using AI to coordinate vulnerability response",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/vulnerability-response-with-ai",
+    "status": "official",
+    "summary": "OpenAI says it is using its Codex and Daybreak models to help security researchers find and fix critical software flaws faster. The company worked with Searchlight Cyber to trace a .NET vulnerability called NemesIIS in Microsoft Exchange and SharePoint, tested the risk, and designed temporary fixes before Microsoft released a patch. OpenAI also expanded access to its models for trusted security researchers and open‑source maintainers through initiatives like Patch the Planet.",
+    "title": "OpenAI uses AI to speed vulnerability response",
+    "why_it_matters": "Faster vulnerability discovery and response protects millions of users who rely on widely used software. By sharing AI tools with researchers and vendors, OpenAI helps reduce the time it takes to patch critical flaws."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-08T17:00:00+00:00",
+    "reason": "New product feature announced by Google",
+    "source": "Google AI",
+    "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+    "status": "official",
+    "summary": "Google released Ask Advisor, a conversational assistant built with Gemini, that lets users ask questions about 2026 data in Google Analytics. It can pull revenue by month, show which age groups convert best, and explain why conversion rates changed. The tool is in beta for English‑language properties.",
+    "title": "Google Analytics adds Ask Advisor, a Gemini‑powered chat tool for year‑end reviews",
+    "why_it_matters": "Marketers can quickly see what worked last year and get insights to plan next year, saving time and improving decision making."
   }
 ]
