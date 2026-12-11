@@ -3463,5 +3463,65 @@
     "summary": "Google released Ask Advisor, a conversational assistant built with Gemini, that lets users ask questions about 2026 data in Google Analytics. It can pull revenue by month, show which age groups convert best, and explain why conversion rates changed. The tool is in beta for English‑language properties.",
     "title": "Google Analytics adds Ask Advisor, a Gemini‑powered chat tool for year‑end reviews",
     "why_it_matters": "Marketers can quickly see what worked last year and get insights to plan next year, saving time and improving decision making."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-10T17:25:57+00:00",
+    "reason": "The article reports a new product update from Google, so it should be published.",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+    "status": "official",
+    "summary": "Google has updated its Gemini Notebook tool to use Gemini 4 models. The upgrade reduces hallucinations by 93% in internal tests and improves citation accuracy by 21%. Users report higher satisfaction and fewer unhelpful responses.",
+    "title": "Google upgrades Gemini Notebook to Gemini 4, cutting hallucinations by 93%",
+    "why_it_matters": "The update makes Gemini Notebook more reliable for research and coding, reducing misinformation and improving user experience."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-10T17:06:40+00:00",
+    "reason": "Official announcement of new transcription models",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "status": "official",
+    "summary": "DeepMind announced Gemini Transcribe Live 1 and Gemini Transcribe 1, new audio models that improve accuracy on real‑world audio. They support many languages, handle noisy phone calls, long recordings up to 8 hours, and let users add up to 1,000 custom terms. They also provide word‑level timestamps and multi‑speaker recognition.",
+    "title": "DeepMind releases new Gemini Transcribe models for better audio transcription",
+    "why_it_matters": "Better transcription helps customer support, meetings, and media to get accurate captions and searchable text. Custom vocabularies reduce errors in specialized fields like finance and medicine."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-10T17:00:00+00:00",
+    "reason": "New updates to SynthID Detector announced by Google AI",
+    "source": "Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "status": "official",
+    "summary": "Google announced new updates to its SynthID Detector. The tool now checks uploaded images, video, and audio for C2PA Content Credentials as well as SynthID watermarks. It also adds partners such as OpenAI, NVIDIA, Kakao, Apple, and HeyGen, and Google Cloud’s Verify AI API is now generally available for images.",
+    "title": "Google Updates SynthID Detector to Include C2PA Credentials and New Partners",
+    "why_it_matters": "The updates give users a single place to see whether media is synthetic and whether it carries official credentials, helping to spot fake content more easily."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-10T13:59:25+00:00",
+    "reason": "New model announced by DeepMind",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "status": "official",
+    "summary": "DeepMind introduced AlphaFold Kinome, a model built on AlphaFold 3 that predicts which kinases modify proteins across species. It provides over 150 million kinase‑protein interaction predictions and confidence scores, helping scientists map cellular signaling networks and understand diseases like cancer.",
+    "title": "DeepMind releases AlphaFold Kinome to map cell signaling",
+    "why_it_matters": "Knowing which kinases control proteins can speed drug discovery and disease research, reducing lab tests and accelerating progress."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-10T08:00:00+00:00",
+    "reason": "Official OpenAI announcement of GPT‑6.2 Astra’s cryo‑EM reconstruction capability",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "status": "official",
+    "summary": "OpenAI says its GPT‑6.2 Astra model can reconstruct density maps from raw cryo‑electron microscopy movies and build atomic models, matching expert performance without using specialized software. The team created CryoAnalysisBench, a 100‑task benchmark with Ligo Biosciences, to evaluate the model’s performance on map reconstruction, model building and resolution improvement.",
+    "title": "OpenAI’s GPT‑6.2 Astra can rebuild molecular structures from cryo‑EM data",
+    "why_it_matters": "If AI can automate the time‑consuming analysis of cryo‑EM data, scientists could learn about disease mechanisms and develop new medicines faster, potentially shortening drug discovery timelines."
   }
 ]
