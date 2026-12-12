@@ -3523,5 +3523,65 @@
     "summary": "OpenAI says its GPT‑6.2 Astra model can reconstruct density maps from raw cryo‑electron microscopy movies and build atomic models, matching expert performance without using specialized software. The team created CryoAnalysisBench, a 100‑task benchmark with Ligo Biosciences, to evaluate the model’s performance on map reconstruction, model building and resolution improvement.",
     "title": "OpenAI’s GPT‑6.2 Astra can rebuild molecular structures from cryo‑EM data",
     "why_it_matters": "If AI can automate the time‑consuming analysis of cryo‑EM data, scientists could learn about disease mechanisms and develop new medicines faster, potentially shortening drug discovery timelines."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-11T19:00:00+00:00",
+    "reason": "Official announcement of a new AI model with detailed capabilities",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "status": "official",
+    "summary": "OpenAI has launched GPT‑6.3 Astra, its newest flagship model. The model outperforms previous versions and rivals other leading models on benchmarks, offering faster speeds and lower cost per task. It adds direct perception of motion and sound, improving its ability to understand audio, video, and complex engineering tasks.",
+    "title": "OpenAI releases GPT‑6.3 Astra, a new flagship AI model",
+    "why_it_matters": "Astra’s advanced multimodal and engineering capabilities make it useful for developers, designers, and engineers, enabling more efficient creation of code, designs, and media. Its lower cost and higher speed also make powerful AI more accessible to a wider range of users."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-11T14:59:34+00:00",
+    "reason": "DeepMind announced two new AI models that can quickly relieve power grid congestion.",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "status": "official",
+    "summary": "DeepMind introduced CANOS-PST and CANOS-Switch, machine‑learning models that predict power‑flow settings for phase‑shifting transformers and substation switches in milliseconds. In tests on realistic U.S. transmission networks, CANOS‑PST cut line overloads by 31% and CANOS‑Switch by 21%, matching slower optimizers but far faster.",
+    "title": "DeepMind releases two AI models that could ease power grid congestion",
+    "why_it_matters": "Faster congestion relief could lower grid‑management costs, reduce the need for costly generator adjustments, and help integrate more renewable energy."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-11T00:00:00+00:00",
+    "reason": "Real story with concrete results",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "status": "official",
+    "summary": "Mozilla built an agentic workflow around OpenAI’s GPT‑6 Cyber that scanned Firefox code and discovered 146 bugs in about three weeks, including 17 high‑severity issues. The system produced test cases and suggested patches that Mozilla’s engineers reviewed and fixed.",
+    "title": "Mozilla used GPT‑6 Cyber to find 146 Firefox bugs",
+    "why_it_matters": "It shows AI can help find and fix security problems faster, making browsers safer for millions of users."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-11T00:00:00+00:00",
+    "reason": "New tool announced by Hugging Face.",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/hf-s3ream",
+    "status": "official",
+    "summary": "Hugging Face introduced hf‑s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket. It runs on HF Jobs, billed by the minute, and can move many terabytes and millions of files quickly without using the user’s local network. In a test, it moved over 1,000 TiB in less than 6 hours for under $1 per TiB.",
+    "title": "Hugging Face releases hf‑s3ream, a tool to copy petabyte‑scale data from Amazon S3 to Hugging Face Buckets",
+    "why_it_matters": "Large datasets can be transferred between cloud services faster and cheaper, and developers can use the tool from a terminal or a browser without setting up a machine."
+  },
+  {
+    "category": "Industry and funding",
+    "decision": "publish",
+    "published": "2026-12-10T19:48:22+00:00",
+    "reason": "Amazon announced plans for mobile AI gadgets in 2027, a new product strategy",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+    "status": "official",
+    "summary": "Amazon’s senior vice‑president of devices, Panos Panay, said the company will launch a range of mobile AI devices in 2027, including smart glasses, to bring Alexa’s deeper reasoning to the pocket. He noted customers are asking for such products and that Amazon is working on several form factors, though a smartphone was not confirmed.",
+    "title": "Amazon plans mobile AI gadgets for 2027, says customers want it",
+    "why_it_matters": "It signals Amazon’s move to extend its AI assistant beyond home devices, potentially changing how people use AI on the go and increasing competition with other mobile assistants."
   }
 ]
