@@ -3583,5 +3583,53 @@
     "summary": "Amazon’s senior vice‑president of devices, Panos Panay, said the company will launch a range of mobile AI devices in 2027, including smart glasses, to bring Alexa’s deeper reasoning to the pocket. He noted customers are asking for such products and that Amazon is working on several form factors, though a smartphone was not confirmed.",
     "title": "Amazon plans mobile AI gadgets for 2027, says customers want it",
     "why_it_matters": "It signals Amazon’s move to extend its AI assistant beyond home devices, potentially changing how people use AI on the go and increasing competition with other mobile assistants."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-14T17:00:04+00:00",
+    "reason": "New AI assistant feature released by Google",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+    "status": "reported",
+    "summary": "Google has launched the Gemini Agent, a free proactive assistant that works inside the Gemini app. The agent can read email, manage calendars, send messages, and even make purchases with Google Pay, all across Google services. It is available today in the US, Canada, Australia, and South Korea.",
+    "title": "Google rolls out free Gemini Agent in its Gemini app",
+    "why_it_matters": "The Gemini Agent lets users handle many tasks with a single AI that integrates with their existing Google accounts, reducing the need for separate apps or setups."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-14T20:00:00+00:00",
+    "reason": "Official OpenAI announcement of new holiday activities in ChatGPT",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/norad-tracks-santa-2026",
+    "status": "official",
+    "summary": "OpenAI and NORAD have added a NORAD Holiday Workshop to ChatGPT, offering three activities: design an elf outfit, customize a toy, and create a holiday story. Families can use these tools to create printable elf designs, visualize toys, and write personalized stories.",
+    "title": "OpenAI and NORAD add new holiday activities to ChatGPT",
+    "why_it_matters": "It lets families use AI to make the holiday season more interactive and creative, extending the popular NORAD Tracks Santa tradition."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-14T18:00:00+00:00",
+    "reason": "Official announcement of a new product feature",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/meet-skydive",
+    "status": "official",
+    "summary": "OpenAI announced Skydive, a new interface in the ChatGPT desktop app that lets users control their computer by speaking or typing. Skydive uses GPT‑6 models to perform actions on the desktop up to 10× faster than previous computer‑use features. It is available to Pro users outside the EEA, UK, Switzerland, and all Business Premium users, with plans to roll out to other regions and Windows soon.",
+    "title": "OpenAI launches Skydive, a voice‑and‑text computer‑control interface",
+    "why_it_matters": "It lets people work faster and more naturally, turning ideas into actions in real time. The feature could change how people use AI to automate tasks on their own computers."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-14T00:00:00+00:00",
+    "reason": "Customer story with concrete result and new product usage",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "status": "official",
+    "summary": "At CodeRabbit, designer Isabella Wang used OpenAI Codex to turn a design into a live preview, create a pull request, and ship an ASCII rabbit animation in about two hours. The animation was added to CodeRabbit’s review comments and received enthusiastic feedback from users.",
+    "title": "Designer uses OpenAI Codex to quickly create and ship an ASCII animation at CodeRabbit",
+    "why_it_matters": "It shows how AI can speed up design-to-code workflows, letting designers implement changes themselves and launch features faster."
   }
 ]
