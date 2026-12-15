@@ -3631,5 +3631,53 @@
     "summary": "At CodeRabbit, designer Isabella Wang used OpenAI Codex to turn a design into a live preview, create a pull request, and ship an ASCII rabbit animation in about two hours. The animation was added to CodeRabbit’s review comments and received enthusiastic feedback from users.",
     "title": "Designer uses OpenAI Codex to quickly create and ship an ASCII animation at CodeRabbit",
     "why_it_matters": "It shows how AI can speed up design-to-code workflows, letting designers implement changes themselves and launch features faster."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-15T15:13:08+00:00",
+    "reason": "New research framework announced by IBM Research",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "status": "official",
+    "summary": "IBM Research announced RAD‑TFM, a framework that uses adaptive synthetic data generation to find and fix weaknesses in tabular foundation models. The method can improve normalized AUC by up to 10.8 percentage points while using less than 0.1% of the original pretraining data, and can raise a frontier model’s win rate from 12% to 92% on difficult tasks. It also turns a weakness in NVIDIA’s Kumo model into a strength and has been validated on healthcare and finance applications.",
+    "title": "IBM Research releases RAD‑TFM, a framework that improves tabular foundation models with synthetic data",
+    "why_it_matters": "Tabular data is common in many industries. RAD‑TFM shows that better models can be built with far less data, making powerful predictive tools faster, cheaper, and more reliable for teams that lack large data science resources."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-15T15:00:00+00:00",
+    "reason": "The article reports new research findings on AI usage in science, published by Google AI.",
+    "source": "Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "status": "official",
+    "summary": "Google AI, DeepMind, and MIT released a research paper that surveyed 1,600 scientists and analyzed over 1 million AI interactions. The study found that most scientists use AI tools, saving an average of 8 hours a week and enabling them to pursue questions that were previously impossible. AI is used across many fields, with chatbots, agents, and specialized tools working together. The research also highlights challenges such as the need for better benchmarks and validation of AI‑generated ideas.",
+    "title": "Scientists use AI to save time and tackle new questions, study shows",
+    "why_it_matters": "The findings show that AI can speed up scientific research and help scientists explore new ideas, which can lead to faster discoveries and innovations that benefit society."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-15T14:00:00+00:00",
+    "reason": "The article reports official findings from Google AI's ATLAS 2.0 study based on 60 million interactions.",
+    "source": "Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+    "status": "official",
+    "summary": "Google AI’s ATLAS 2.0 report, built on 60 million de‑identified interactions across its Gemini app, AI Mode in Search, and Gemini API, shows that AI use is growing worldwide, especially among young adults. The data cover 151 countries and 1,500 regions, revealing that AI touches more than 90 % of global jobs through a small set of common tasks, and that people use AI to improve local livelihoods and household chores.",
+    "title": "Google AI reports on 60 million interactions: adoption, job impact, and everyday use",
+    "why_it_matters": "The findings illustrate how AI is already shaping work and daily life, highlight gaps in adoption linked to internet access, and provide evidence for policymakers and businesses to support broader, more equitable AI use."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-14T00:00:00+00:00",
+    "reason": "Customer story showing Ollive AI uses OpenAI’s Decisions API and Codex to monitor and correct AI agent behavior",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "status": "official",
+    "summary": "Ollive AI, building an insurance layer for AI liability, uses OpenAI’s Decisions API to flag when agents break rules and Codex to test fixes. In a healthcare demo, the system caught an agent that disclosed a member ID without verifying identity, and Codex helped developers correct the behavior before deployment. The approach shows how companies can enforce contract terms and regulatory rules in real‑time AI conversations.",
+    "title": "Ollive AI uses OpenAI’s Decisions API and Codex to monitor AI agents",
+    "why_it_matters": "It demonstrates a practical way for businesses to add accountability to AI agents, reducing liability and ensuring compliance with regulations. It also shows how OpenAI’s APIs can be used for safety and compliance."
   }
 ]
