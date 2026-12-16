@@ -3679,5 +3679,53 @@
     "summary": "Ollive AI, building an insurance layer for AI liability, uses OpenAI’s Decisions API to flag when agents break rules and Codex to test fixes. In a healthcare demo, the system caught an agent that disclosed a member ID without verifying identity, and Codex helped developers correct the behavior before deployment. The approach shows how companies can enforce contract terms and regulatory rules in real‑time AI conversations.",
     "title": "Ollive AI uses OpenAI’s Decisions API and Codex to monitor AI agents",
     "why_it_matters": "It demonstrates a practical way for businesses to add accountability to AI agents, reducing liability and ensuring compliance with regulations. It also shows how OpenAI’s APIs can be used for safety and compliance."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-15T18:01:30+00:00",
+    "reason": "Official announcement of a new music model with clear features",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "status": "official",
+    "summary": "DeepMind’s Lyria 4 is a new music generation model that works like a studio collaborator. It plans a song before generating, can use a user’s own recordings as a starting point, and lets you edit individual sections or instruments without re‑generating the whole track. The model is available today in Google Flow Music, the Gemini API, Google AI Studio, and the Gemini app for eligible subscribers.",
+    "title": "DeepMind releases Lyria 4, a music co‑production model",
+    "why_it_matters": "It lets musicians and hobbyists create and refine songs more efficiently, turning ideas into full tracks with fewer trial‑and‑error steps. The model shows how AI can support creative workflows rather than just produce finished music."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-15T09:55:26+00:00",
+    "reason": "Official announcement of a new AI model with clear details",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "status": "official",
+    "summary": "DeepMind announced Gemini Decision 2, a new decision model that returns probability scores for multiple-choice, yes/no, or rubric questions in a single API call. It is faster and more accurate than its predecessor, with 120‑170 ms latency and a top score of 79 on the Artificial Analysis Decision Index. The model supports multimodal inputs, up to 256 K tokens, and is already used by Google teams for YouTube content quality and Shopping offer selection.",
+    "title": "DeepMind launches Gemini Decision 2, a faster decision model",
+    "why_it_matters": "Developers can quickly evaluate complex documents or media for compliance, quality, or routing without generating text, saving time and cost. The model’s speed and accuracy help large services like YouTube and Shopping improve decision quality at scale."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-15T00:00:00+00:00",
+    "reason": "Official release of a new browser-based AI generation library",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/diffusersjs",
+    "status": "official",
+    "summary": "Hugging Face released Diffusers.js, a JavaScript library that lets users run state‑of‑the‑art diffusion models directly in the browser using WebGPU. The library supports image, video, and music generation with eight model families, loads checkpoints straight from the Hugging Face Hub, and requires no server or API key.",
+    "title": "Diffusers.js: Run diffusion models locally in the browser",
+    "why_it_matters": "It lets developers and everyday users create AI art, video, and music offline, keeping prompts and results on their own device and reducing latency."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-15T18:00:53+00:00",
+    "reason": "NVIDIA officially announced a new tabular language prediction model",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "status": "official",
+    "summary": "NVIDIA introduced the Kumo‑Labs Tabular Language Prediction (TLP) model, a multimodal LLM that uses a tabular foundation model encoder to make predictions on tabular data. The model accepts a table and descriptive text, and can learn from fewer example rows by combining table structure with knowledge learned during LLM pre‑training. It is open‑source, pre‑trained on synthetic data, and available on Hugging Face.",
+    "title": "NVIDIA releases Kumo‑Labs Tabular Language Prediction model that lets LLMs learn from tables",
+    "why_it_matters": "It shows how large language models can handle structured data more efficiently, which can help businesses use AI for tasks like fraud detection, medical record analysis, and other table‑based predictions without heavy feature engineering."
   }
 ]
