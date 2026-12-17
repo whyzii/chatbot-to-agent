@@ -3775,5 +3775,65 @@
     "summary": "OpenAI introduced a new technique called dynamic weird machine programming, where a model can adapt its exploit payload in real time to the target's state. In tests against an NGINX HTTP/2 bug, the technique achieved code execution every time, while traditional exploits failed. The authors suggest defenders should use AI‑assisted testing to reassess exploitability and adjust CVSS scores.",
     "title": "OpenAI shows AI can reliably exploit vulnerabilities",
     "why_it_matters": "If AI can make hard‑to‑exploit bugs easier to attack, security teams must update their risk assessments and patch priorities. This could change how quickly vulnerabilities are fixed and how attackers choose targets."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-17T17:52:43+00:00",
+    "reason": "The article announces a new version of Granite Switch with detailed features and benchmarks.",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "status": "official",
+    "summary": "IBM Granite released Granite Switch 4.1.2, adding a better Decision adapter that speeds routing decisions and new agent adapter functions for clarification, hallucination detection, and citation. Benchmarks show it can route requests faster than Claude Sonnet 5 and works with closed frontier models.",
+    "title": "Granite Switch 4.1.2 release improves decision routing and agent functions",
+    "why_it_matters": "The update lets businesses run faster, cheaper routing and add useful agent tools without retraining base models, making AI deployments more efficient."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-17T17:00:00+00:00",
+    "reason": "Official announcement of a new model",
+    "source": "Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "status": "official",
+    "summary": "Google AI announced EmbeddingGemma for Biomedicine, a lightweight multimodal embedding model that maps medical images, clinical text, and single‑cell gene expression into a shared embedding space. It can run on local workstations, hospital servers, or offline, enabling private, on‑premises search, classification, clustering, and retrieval‑augmented generation for biomedical data. The model outperforms many baselines on 32 of 33 biomedical benchmarks and can be paired with MedGemma 2 for retrieval‑augmented generation.",
+    "title": "Google releases EmbeddingGemma for Biomedicine, a lightweight multimodal embedding model for health AI",
+    "why_it_matters": "Developers can keep sensitive patient data inside their own infrastructure while still using powerful AI for search and decision support. The small size and long context window make it practical for hospitals and research labs that need privacy and offline capability."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-17T00:00:00+00:00",
+    "reason": "The Hugging Face blog announces a new open‑source recipe and model for efficient multi‑agent collaboration.",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/smolswarm",
+    "status": "official",
+    "summary": "Hugging Face released SmolSwarm, a simple training recipe that uses self‑distillation to turn a single model into a team of agents that work together on a shared message board. The recipe fine‑tunes Qwen3.5‑9B into SmolSwarm‑9B and shows that a four‑agent team can match the accuracy of a sixteen‑agent base model while using far fewer tokens. The full recipe, datasets, code and a terminal tool Pi Swarm are open‑source.",
+    "title": "SmolSwarm: a recipe that trains small AI agents to collaborate efficiently",
+    "why_it_matters": "The approach lets developers build efficient multi‑agent systems without huge compute. It shows that small models can cooperate effectively, which could lower the cost of AI services and enable new applications that need teamwork between agents."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-17T00:00:00+00:00",
+    "reason": "Customer story with concrete results and new use of OpenAI tools",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/business/customer-stories/perfectted",
+    "status": "official",
+    "summary": "PerfectTed, a matcha beverage company, has integrated OpenAI’s ChatGPT and Codex into its workflow. The company reports over 84,000 interactions in 2026, using the tools for design, marketing campaign planning, product development and event logistics, cutting planning time from months to weeks. It has hired a Head of AI and built an API‑powered form to streamline sampling requests.",
+    "title": "PerfectTed uses OpenAI to speed up marketing and operations",
+    "why_it_matters": "It shows how a small company can use AI to scale operations and launch new markets faster, illustrating practical benefits of OpenAI tools for businesses."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-17T17:00:00+00:00",
+    "reason": "Official report from OpenAI about election support and safeguards",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/global-post-election-report",
+    "status": "official",
+    "summary": "OpenAI published a report on its work during the 2026 global elections. It explains how ChatGPT helped voters get accurate, neutral answers, how it partnered with Democracy Works and the Associated Press to provide reliable voting info and live results, and how it used safeguards to reduce misuse. The report also shares usage stats, such as 20 million registration questions answered and 15 million election‑day queries answered with live counts.",
+    "title": "OpenAI releases global post‑election report",
+    "why_it_matters": "It shows how AI can support fair elections by giving voters trustworthy information and protecting against misinformation."
   }
 ]
