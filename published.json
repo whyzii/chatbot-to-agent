@@ -3727,5 +3727,53 @@
     "summary": "NVIDIA introduced the Kumo‑Labs Tabular Language Prediction (TLP) model, a multimodal LLM that uses a tabular foundation model encoder to make predictions on tabular data. The model accepts a table and descriptive text, and can learn from fewer example rows by combining table structure with knowledge learned during LLM pre‑training. It is open‑source, pre‑trained on synthetic data, and available on Hugging Face.",
     "title": "NVIDIA releases Kumo‑Labs Tabular Language Prediction model that lets LLMs learn from tables",
     "why_it_matters": "It shows how large language models can handle structured data more efficiently, which can help businesses use AI for tasks like fraud detection, medical record analysis, and other table‑based predictions without heavy feature engineering."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-16T20:03:38+00:00",
+    "reason": "New Gemini models announced by DeepMind",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "status": "official",
+    "summary": "Google DeepMind announced two new Gemini models. Gemini Live 1 is a real‑time dialogue model that can speak in more than 70 languages and support over 2,000 voices. Gemini Live Duplex 1 can see, listen, and talk at the same time, acting as a real‑time collaborator that can interrupt and respond while you speak.",
+    "title": "Google DeepMind releases Gemini Live 1 and Gemini Live Duplex 1 for real‑time audio‑visual conversation",
+    "why_it_matters": "These models let people talk to AI more naturally, like in a real conversation, and can be used in apps that need voice assistants or collaborative tools. Developers can try them in Google AI Studio and use the Live Interactions API."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-16T16:00:35+00:00",
+    "reason": "Official announcement of a new AI cybersecurity model.",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "status": "official",
+    "summary": "DeepMind announced Gemini Titanium, a specialized AI model for cybersecurity. It is available to vetted partners through the Fairwind Beacon tier and has shown superior performance in vulnerability discovery, patching, penetration testing, and threat investigation in real-world tests with Chrome, Wiz, Mandiant, and Google SecOps. Early testing uncovered over 100 zero‑day vulnerabilities on critical systems.",
+    "title": "DeepMind releases Gemini Titanium, a new AI model for cyber defense",
+    "why_it_matters": "AI can help find and fix software bugs faster and protect organizations from automated attacks, making everyday software like Chrome safer."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-15T18:00:00+00:00",
+    "reason": "Official announcement of a new feature in Google Flow",
+    "source": "Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "status": "official",
+    "summary": "Google has released an updated agent in its Flow tool for early access subscribers. The agent can plan, generate, edit, and score multi‑shot videos up to 60 seconds, handling tasks like shot planning, voiceover generation, music sync, motion graphics, and brand‑ready exports. It works in a continuous chat thread and lets users adjust parts without redoing the whole video.",
+    "title": "Google Flow adds a new creative agent for video projects",
+    "why_it_matters": "The new agent lets creators produce polished videos faster and with less manual work, simplifying marketing and content creation for businesses and individuals."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-15T18:00:00+00:00",
+    "reason": "The article reports a new AI‑driven exploit technique from OpenAI, providing concrete evidence and implications for defenders.",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "status": "official",
+    "summary": "OpenAI introduced a new technique called dynamic weird machine programming, where a model can adapt its exploit payload in real time to the target's state. In tests against an NGINX HTTP/2 bug, the technique achieved code execution every time, while traditional exploits failed. The authors suggest defenders should use AI‑assisted testing to reassess exploitability and adjust CVSS scores.",
+    "title": "OpenAI shows AI can reliably exploit vulnerabilities",
+    "why_it_matters": "If AI can make hard‑to‑exploit bugs easier to attack, security teams must update their risk assessments and patch priorities. This could change how quickly vulnerabilities are fixed and how attackers choose targets."
   }
 ]
