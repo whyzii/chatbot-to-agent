@@ -3835,5 +3835,65 @@
     "summary": "OpenAI published a report on its work during the 2026 global elections. It explains how ChatGPT helped voters get accurate, neutral answers, how it partnered with Democracy Works and the Associated Press to provide reliable voting info and live results, and how it used safeguards to reduce misuse. The report also shares usage stats, such as 20 million registration questions answered and 15 million election‑day queries answered with live counts.",
     "title": "OpenAI releases global post‑election report",
     "why_it_matters": "It shows how AI can support fair elections by giving voters trustworthy information and protecting against misinformation."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-17T19:18:22+00:00",
+    "reason": "LG announced a new AI software for its monitors",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+    "status": "official",
+    "summary": "LG announced AIbyMe, a Windows 11 app that lets users connect to ChatGPT or Gemini and view the chatbot in a dedicated SideStage area on LG monitors. The software will be available next year on three gaming monitors: the UltraGear evo GX9, UltraFine evo, and 44G900C. AIbyMe uses the on‑screen content as context, so users can get gaming tips, spreadsheet help, or document summaries without copying text.",
+    "title": "LG releases AIbyMe software for its 2027 monitors",
+    "why_it_matters": "It lets people get AI help directly on their monitor, making tasks like gaming, editing, or data analysis faster and easier."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-17T17:00:00+00:00",
+    "reason": "Official announcement of a new app from Google",
+    "source": "Google AI",
+    "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "status": "official",
+    "summary": "Google has released a new Google Finance app for iOS. It offers real‑time market data, portfolio tracking, and AI‑powered answers to finance questions.",
+    "title": "Google launches iOS app for real‑time market data and AI insights",
+    "why_it_matters": "The app lets users view up‑to‑date market information and get AI explanations on their phone, making investing easier and more accessible."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-16T18:47:34+00:00",
+    "reason": "The article reports a real event involving AI tool misuse and company responses",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "status": "reported",
+    "summary": "Russia ran a recruitment campaign that used AI‑generated images, software, and social media apps from Anthropic, OpenAI and Meta to lure foreign nationals from low‑income countries. The companies reported that they disrupted the operation, which had promised large payments but only signed about 70 recruits, 15 of whom traveled to Russia to join the armed forces.",
+    "title": "Russia used AI tools from major US companies to recruit foreign fighters for Ukraine war",
+    "why_it_matters": "It shows that AI tools can be used to facilitate war recruitment and that tech companies can intervene to stop such misuse."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-16T17:49:10+00:00",
+    "reason": "FTC settlement confirmed by Google and FTC, clear policy change",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+    "status": "official",
+    "summary": "Google agreed to pay $1 billion to settle FTC claims that it rolled out Gemini to children under 13 and collected their data without proper consent. The settlement requires Google to delete any personal data collected from kids and to allow parents and schools to use its search engine without AI mode. It also forces Google to implement a program ensuring its AI tools comply with COPPA.",
+    "title": "Google to pay $1B to let kids opt out of AI in school search",
+    "why_it_matters": "Parents and schools can now control whether children see AI features in search, protecting kids’ privacy and giving parents a say in their children’s online experience."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-17T21:45:45+00:00",
+    "reason": "The article reports a new product delay with confirmed source",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+    "status": "reported",
+    "summary": "OpenAI has pushed back the release of its smart speaker, originally expected in February 2027, to March or April 2027, according to a report from The Information. The delay is linked to supply chain issues and the company is weighing potential business applications for the device.",
+    "title": "OpenAI delays smart speaker launch as it considers business uses",
+    "why_it_matters": "It shows that OpenAI is still refining its hardware plans and that supply chain challenges can affect product timelines, while hinting at new business uses for the speaker."
   }
 ]
