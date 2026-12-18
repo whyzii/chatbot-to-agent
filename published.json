@@ -3895,5 +3895,17 @@
     "summary": "OpenAI has pushed back the release of its smart speaker, originally expected in February 2027, to March or April 2027, according to a report from The Information. The delay is linked to supply chain issues and the company is weighing potential business applications for the device.",
     "title": "OpenAI delays smart speaker launch as it considers business uses",
     "why_it_matters": "It shows that OpenAI is still refining its hardware plans and that supply chain challenges can affect product timelines, while hinting at new business uses for the speaker."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-17T19:24:18+00:00",
+    "reason": "Article describes a new integration of Molmo 3 into vLLM, a tool update",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "status": "official",
+    "summary": "The Hugging Face blog reports that Molmo 3, a vision‑language model that uses attention‑based pointing and segmentation, has been ported into the vLLM inference framework. The post details the hacks required to fit Molmo 3’s new heads into vLLM’s pipeline and discusses how code infrastructure can affect model design.",
+    "title": "Molmo 3 integrated into vLLM with new segmentation and pointing",
+    "why_it_matters": "It shows how advanced multimodal models can run efficiently on open‑source inference engines, making them easier for developers to use."
   }
 ]
