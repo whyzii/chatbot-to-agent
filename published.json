@@ -3907,5 +3907,17 @@
     "summary": "The Hugging Face blog reports that Molmo 3, a vision‑language model that uses attention‑based pointing and segmentation, has been ported into the vLLM inference framework. The post details the hacks required to fit Molmo 3’s new heads into vLLM’s pipeline and discusses how code infrastructure can affect model design.",
     "title": "Molmo 3 integrated into vLLM with new segmentation and pointing",
     "why_it_matters": "It shows how advanced multimodal models can run efficiently on open‑source inference engines, making them easier for developers to use."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-18T05:00:13+00:00",
+    "reason": "Article reports measured results on a real product, official source",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "status": "official",
+    "summary": "NVIDIA’s Nemotron 3.5 Transcribe model was tested on Arabic speech. Using an Arabic prompt instead of an English one lowered the word error rate by about 11 percentage points on the SADA test set. The improvement comes mainly from the model producing Arabic script instead of mixed or non‑Arabic scripts.",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Prompt language improves accuracy",
+    "why_it_matters": "It shows that the wording of a prompt can significantly affect speech‑to‑text accuracy, which matters for developers building reliable Arabic voice assistants or transcription tools."
   }
 ]
