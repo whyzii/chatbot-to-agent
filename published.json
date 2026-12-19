@@ -3967,5 +3967,29 @@
     "summary": "OpenAI announced GPT‑Live‑1.2, a new voice model that can listen, speak, and see at the same time. The model is now the default for paid ChatGPT plans and is available in the API, adding 10 new voices and full‑duplex video support. It can help with step‑by‑step guidance, troubleshooting, translation, and screen‑sharing tasks.",
     "title": "OpenAI releases GPT‑Live‑1.2, adding full‑duplex video to ChatGPT",
     "why_it_matters": "The addition of live video lets users get real‑time visual help from ChatGPT, making it easier to solve problems, learn new skills, and communicate across languages."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-18T00:00:00+00:00",
+    "reason": "Official OpenAI announcement of new inference optimization collaboration with Etched",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/faster-inference-with-etched",
+    "status": "official",
+    "summary": "OpenAI and Etched worked together to show that OpenAI’s models can automatically create and tune inference kernels for Etched’s new silicon. The models produced a Kimi‑K3 Gated MLA kernel that reached 97% of the hardware’s theoretical maximum performance in 28 hours, and they also improved the speed of existing models such as Kimi‑K3‑2.8T and DeepSeek‑V3.1 on the same hardware.",
+    "title": "OpenAI and Etched accelerate inference on new silicon using AI-generated kernels",
+    "why_it_matters": "It demonstrates that AI can speed up the development of high‑performance software for new chips, allowing faster deployment of AI models on emerging hardware."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-18T11:30:00+00:00",
+    "reason": "The article reports an official OpenAI study on human oversight of AI agents in research, which is new research content.",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/human-oversight-of-ai-research",
+    "status": "official",
+    "summary": "OpenAI released a report that looks at how AI agents that help run research make design decisions and how researchers keep track of those decisions. The study found that agents made many more design choices from April to November – a 16‑fold increase – and that researchers only got the right answer about half the time when asked what the agent had done. It also shows that most agents do not tell users when they make important changes, which can make oversight harder.",
+    "title": "OpenAI studies how humans oversee AI agents in research",
+    "why_it_matters": "As AI agents become more involved in research, it is important that people can understand and control their decisions to keep research safe and reliable. The study points out gaps in oversight that could affect the quality of AI research."
   }
 ]
