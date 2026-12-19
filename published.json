@@ -3991,5 +3991,29 @@
     "summary": "OpenAI released a report that looks at how AI agents that help run research make design decisions and how researchers keep track of those decisions. The study found that agents made many more design choices from April to November – a 16‑fold increase – and that researchers only got the right answer about half the time when asked what the agent had done. It also shows that most agents do not tell users when they make important changes, which can make oversight harder.",
     "title": "OpenAI studies how humans oversee AI agents in research",
     "why_it_matters": "As AI agents become more involved in research, it is important that people can understand and control their decisions to keep research safe and reliable. The study points out gaps in oversight that could affect the quality of AI research."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-18T08:00:00+00:00",
+    "reason": "The article describes a new feature released by OpenAI.",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "status": "official",
+    "summary": "OpenAI announced Intelligent UI, a system that lets ChatGPT generate user interfaces tailored to each answer. It replaces Markdown with a new response format, adding a server‑side compiler, client runtime, and native renderers. The system supports interactive elements like charts, forms, and mini‑apps, improving speed and usability.",
+    "title": "OpenAI introduces Intelligent UI for ChatGPT",
+    "why_it_matters": "It lets ChatGPT give visual, interactive answers instead of plain text, making it easier for users to understand and act on information. It shows how AI can produce richer experiences directly in chat."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-18T00:00:00+00:00",
+    "reason": "New adapter released by Hugging Face, official announcement",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "status": "official",
+    "summary": "Hugging Face released a LoRA adapter for the Qwen4-35B model that works at low, high, and xhigh reasoning levels. The adapter reduces output tokens by 21% at high effort while matching the base model’s solve rate on SWE‑bench Pro Hard. It was trained with reinforcement learning and is available on the Hugging Face Hub and as a GGUF for local use.",
+    "title": "Qwen4-35B-A3B harness adapter cuts tokens and keeps coding performance",
+    "why_it_matters": "The adapter lets developers run efficient coding agents locally, saving compute and reducing token usage, which can lower costs and speed up software engineering tasks."
   }
 ]
