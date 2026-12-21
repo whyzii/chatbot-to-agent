@@ -4039,5 +4039,53 @@
     "summary": "Qodo’s code‑review platform, PR‑Agent, now runs 1.5 times faster and uses half as many tokens when using OpenAI’s GPT‑5.6 and GPT‑6 models. The upgrade also raises the share of bug findings that developers act on by about 20%.",
     "title": "Qodo’s code reviews 1.5× faster and use 50% fewer tokens with OpenAI models",
     "why_it_matters": "Faster, cheaper code reviews let enterprises save engineering time and catch bugs before production, improving software quality and reducing costs."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-21T18:12:39+00:00",
+    "reason": "Official release of new LFM3 drafters that speed up inference on edge devices",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "status": "official",
+    "summary": "LiquidAI released LFM3-DFlash2 drafters, two small models that draft multiple tokens at once. They work with 4‑bit LFM3‑1.7B and LFM3‑VL‑2B and can run on Apple silicon and Samsung phones. On an Apple M5 Max the speed is 3.4× faster, and on a Galaxy S26 Ultra it is 4.5× faster than the models without a drafter.",
+    "title": "New DFlash2 drafters speed LFM3 on laptops and phones",
+    "why_it_matters": "Faster inference means quicker responses for apps that run on phones or laptops, making large language models more usable on everyday devices."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-21T14:00:00+00:00",
+    "reason": "Official announcement of a new program with new model access",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/voyager",
+    "status": "official",
+    "summary": "OpenAI announced Voyager, a new program that lets companies and research groups partner with the company to access emerging AI capabilities. The first model available through Voyager is GPT‑Ada, which OpenAI says has improved software performance and helped design complex chips. Partners work with OpenAI to develop new, possibly unique, capabilities and help bring them to the public quickly.",
+    "title": "OpenAI launches Voyager program for early access to new AI models",
+    "why_it_matters": "For businesses and researchers, Voyager offers a way to try cutting‑edge AI before it is released to everyone, potentially giving them a competitive edge in software and hardware development."
+  },
+  {
+    "category": "Research",
+    "decision": "publish",
+    "published": "2026-12-21T06:00:00+00:00",
+    "reason": "The article reports new research using GPT‑Ada, a product from OpenAI, and is suitable for the site.",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/gpt-ada-physics",
+    "status": "official",
+    "summary": "Two physics papers show how GPT‑Ada, the first model in OpenAI’s Voyager program, helped researchers build a simpler model of the universe’s accelerating expansion in M‑theory and develop a new method to simulate the Standard Model over time.",
+    "title": "GPT‑Ada helps physicists make progress on decades‑old problems",
+    "why_it_matters": "It demonstrates that AI can speed up fundamental physics research, helping scientists tackle long‑standing questions about the universe and particle interactions."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-21T00:00:00+00:00",
+    "reason": "Official release of new cybersecurity models by OpenAI",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "status": "official",
+    "summary": "OpenAI announced GPT‑6.2 Cyber, a model that can find, patch, and test exploits, and GPT‑6.3 Astra, a general‑purpose model with fewer refusals for security tasks. The models perform well on benchmarks, finding exploits in over 80% of cases and patching binaries directly. They are available to Daybreak customers through Amazon Bedrock and other channels.",
+    "title": "OpenAI releases GPT‑6.2 Cyber and GPT‑6.3 Astra for cybersecurity",
+    "why_it_matters": "These models can help security teams find and fix vulnerabilities faster, reducing the risk of attacks on software and devices."
   }
 ]
