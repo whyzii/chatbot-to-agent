@@ -4099,5 +4099,29 @@
     "summary": "Maximo Robotics has deployed tracked robots with robotic arms that automatically pick up and place solar panels, boosting installation rates per worker‑shift hour by 2.5 times. The company has completed over 300,000 tasks on utility‑scale projects and plans to tackle 3 million more in 2027.",
     "title": "Robots help build solar farms amid US labor shortage",
     "why_it_matters": "The robots can speed up solar farm construction and help the US meet its goal of doubling solar capacity in five years, easing the labor shortage that threatens growth."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-21T05:44:00+00:00",
+    "reason": "Official announcement of a new model and its use in game development",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/next-generation-game-development",
+    "status": "official",
+    "summary": "OpenAI announced GPT‑Ada, a new AI model that can generate realistic, editable 3D worlds for games. The model was used to turn the animated film CRITTERZ into a playable game and to prototype a new game in Unreal Engine in two weeks. It can speed up game prototyping and give artists fine control over characters and environments.",
+    "title": "OpenAI releases GPT‑Ada, a model that builds 3D game worlds",
+    "why_it_matters": "Game developers can test ideas faster and create richer worlds with less technical work. Filmmakers can turn their films into interactive experiences more easily."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-21T12:00:51+00:00",
+    "reason": "The article reports new policy actions and public opposition to data centers, fitting the policy and safety category.",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+    "status": "reported",
+    "summary": "In 2026, voters in many U.S. communities voted against building new data centers, leading several states to impose construction bans. The backlash has disrupted over $260 billion in projects, prompted fines for hidden gas generators, and forced companies like Amazon and Microsoft to face community demands for transparency and fair‑share agreements.",
+    "title": "US voters reject new data centers, prompting state bans and industry pushback",
+    "why_it_matters": "Data centers use huge amounts of energy and water, raising environmental and cost concerns for local residents. The new bans and regulations could shape how AI companies grow and how communities protect their resources."
   }
 ]
