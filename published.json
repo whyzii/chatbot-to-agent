@@ -4123,5 +4123,53 @@
     "summary": "In 2026, voters in many U.S. communities voted against building new data centers, leading several states to impose construction bans. The backlash has disrupted over $260 billion in projects, prompted fines for hidden gas generators, and forced companies like Amazon and Microsoft to face community demands for transparency and fair‑share agreements.",
     "title": "US voters reject new data centers, prompting state bans and industry pushback",
     "why_it_matters": "Data centers use huge amounts of energy and water, raising environmental and cost concerns for local residents. The new bans and regulations could shape how AI companies grow and how communities protect their resources."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-22T19:00:00+00:00",
+    "reason": "Official OpenAI announcement of a new ChatGPT for Financial Services update",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "status": "official",
+    "summary": "OpenAI released an update to its ChatGPT for Financial Services, powered by the new GPT‑6.3 Astra model. The update adds stronger financial reasoning, a new financial search index, company screeners, and email integration for term‑sheet comparison, plus consensus estimates from LSEG and private company data from Grata Intelligence.",
+    "title": "OpenAI updates ChatGPT for Financial Services with GPT‑6.3 Astra",
+    "why_it_matters": "The update gives financial professionals better tools to analyze companies and prepare client conversations, improving accuracy and efficiency. It shows AI is becoming more specialized for finance."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-22T14:02:46+00:00",
+    "reason": "Official announcement of a new security tool for AI agents",
+    "source": "Google DeepMind",
+    "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "status": "official",
+    "summary": "DeepMind has released a security oversight agent that watches AI agents while they run tasks. It uses a mix of rules and AI to stop malicious actions before they happen. Tests show it cuts attacks by up to four times and lets most normal actions go through.",
+    "title": "DeepMind introduces real‑time security oversight for AI agents",
+    "why_it_matters": "People use AI agents to run code and access data. This tool helps keep those actions safe and reduces the risk of data leaks or harmful commands."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-22T12:00:00+00:00",
+    "reason": "Official OpenAI update on safety case policy, relevant for safety category",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/openai-safety-cases-update",
+    "status": "official",
+    "summary": "OpenAI now requires every research job that involves inference to have an approved safety case before it can run. The safety cases cover alignment, containment, and monitoring, and are enforced by a system called Control Room. The new process has slowed research but improved safeguards, and led to a pause on large agent‑fleet experiments until a dedicated safety case is approved.",
+    "title": "OpenAI updates safety case process for research workloads",
+    "why_it_matters": "It shows how AI companies are tightening safety procedures, which can affect how quickly new models are trained and deployed."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-21T00:00:00+00:00",
+    "reason": "Customer story shows concrete improvement with new model",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "status": "official",
+    "summary": "Hebbia, an AI tool for mergers and acquisitions, says its new GPT‑6.3 Astra model lets users reach correct answers in about five steps instead of nine, a 40% reduction in steps. The model applies definitions from one document to figures in another and cites sources for each answer.",
+    "title": "Hebbia cuts analysis steps by 40% with GPT‑6.3 Astra",
+    "why_it_matters": "Faster, more reliable analysis saves time for bankers, investors, and lawyers, letting them focus on interpreting results rather than assembling data."
   }
 ]
