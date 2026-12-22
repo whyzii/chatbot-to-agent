@@ -4087,5 +4087,17 @@
     "summary": "OpenAI announced GPT‑6.2 Cyber, a model that can find, patch, and test exploits, and GPT‑6.3 Astra, a general‑purpose model with fewer refusals for security tasks. The models perform well on benchmarks, finding exploits in over 80% of cases and patching binaries directly. They are available to Daybreak customers through Amazon Bedrock and other channels.",
     "title": "OpenAI releases GPT‑6.2 Cyber and GPT‑6.3 Astra for cybersecurity",
     "why_it_matters": "These models can help security teams find and fix vulnerabilities faster, reducing the risk of attacks on software and devices."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-21T20:29:59+00:00",
+    "reason": "New robotics tool for solar installation reported by Ars Technica",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+    "status": "reported",
+    "summary": "Maximo Robotics has deployed tracked robots with robotic arms that automatically pick up and place solar panels, boosting installation rates per worker‑shift hour by 2.5 times. The company has completed over 300,000 tasks on utility‑scale projects and plans to tackle 3 million more in 2027.",
+    "title": "Robots help build solar farms amid US labor shortage",
+    "why_it_matters": "The robots can speed up solar farm construction and help the US meet its goal of doubling solar capacity in five years, easing the labor shortage that threatens growth."
   }
 ]
