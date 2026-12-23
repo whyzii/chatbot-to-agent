@@ -4171,5 +4171,41 @@
     "summary": "Hebbia, an AI tool for mergers and acquisitions, says its new GPT‑6.3 Astra model lets users reach correct answers in about five steps instead of nine, a 40% reduction in steps. The model applies definitions from one document to figures in another and cites sources for each answer.",
     "title": "Hebbia cuts analysis steps by 40% with GPT‑6.3 Astra",
     "why_it_matters": "Faster, more reliable analysis saves time for bankers, investors, and lawyers, letting them focus on interpreting results rather than assembling data."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-23T18:30:32+00:00",
+    "reason": "Relevant policy guidance on AI use in legal complaints",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+    "status": "official",
+    "summary": "Judge Barry Clarke, head of England and Wales Employment Tribunals, warned that AI‑generated complaints are flooding the courts and issued 18 pages of guidance and sample prompts to help people use AI correctly.",
+    "title": "UK judge urges better AI prompts to avoid legal complaints",
+    "why_it_matters": "The guidance shows how courts are adapting to AI‑generated legal documents and gives users clear rules to avoid mistakes."
+  },
+  {
+    "category": "Policy and safety",
+    "decision": "publish",
+    "published": "2026-12-23T16:01:07+00:00",
+    "reason": "Relevant policy discussion with no official announcement",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+    "status": "reported",
+    "summary": "The article discusses how the US is grappling with AI regulation. The Trump administration’s anti‑regulatory stance clashes with a new Congress that wants accountability. States are stepping in to create rules while the federal government lags behind.",
+    "title": "US AI regulation debate: from federal plans to state actions",
+    "why_it_matters": "AI is used in many parts of life, so how it is regulated will affect users, developers, and businesses. State‑level rules could become the first real standards for AI in the US."
+  },
+  {
+    "category": "New models",
+    "decision": "publish",
+    "published": "2026-12-23T00:00:00+00:00",
+    "reason": "Official announcement of a new AI model for animation",
+    "source": "OpenAI",
+    "source_url": "https://openai.com/index/animating-worlds",
+    "status": "official",
+    "summary": "OpenAI unveiled GPT‑Ada, a model that can write code and use professional 3D tools to build characters, environments, camera movements, and physics for animated scenes. Artists can edit each element independently, refine lighting, sound, and timing through prompts, and even convert animated worlds into playable games.",
+    "title": "OpenAI releases GPT‑Ada, a model that writes code for fully editable animations",
+    "why_it_matters": "The model lowers the technical barrier for animation, letting artists and small teams create complex, high‑quality animated worlds without deep coding expertise."
   }
 ]
