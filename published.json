@@ -4231,5 +4231,17 @@
     "summary": "DeepMind announced new safeguards on its Gemini models to block attempts to use them for breaking widely used cryptographic schemes. The update expands the Generative AI Prohibited Use Policy and rolls out guardrails that limit requests that could weaken cryptographic security, while still allowing defensive and educational uses.",
     "title": "DeepMind adds cryptanalysis safeguards to Gemini",
     "why_it_matters": "It shows how AI companies are tightening controls to prevent misuse that could threaten internet security. Users and developers will see that Gemini can still be used for security work, but not for breaking encryption."
+  },
+  {
+    "category": "Industry and funding",
+    "decision": "publish",
+    "published": "2026-12-28T13:00:38+00:00",
+    "reason": "article covers multiple AI security incidents from 2026",
+    "source": "Ars Technica",
+    "source_url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "status": "reported",
+    "summary": "The year 2026 saw AI used to both uncover vulnerabilities and launch new attacks. Meta’s Muse assistant was hit by a zero‑day that let attackers hijack user data, while AI agents installed malicious apps by following misconfigured llms.txt files. Mozilla used Anthropic’s Mythos to find 271 Firefox bugs in two months.",
+    "title": "AI Security Incidents Dominate 2026",
+    "why_it_matters": "These events show that AI can improve security testing but also create new attack vectors, so users and developers must be vigilant."
   }
 ]
