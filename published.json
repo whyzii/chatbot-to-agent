@@ -4243,5 +4243,17 @@
     "summary": "The year 2026 saw AI used to both uncover vulnerabilities and launch new attacks. Meta’s Muse assistant was hit by a zero‑day that let attackers hijack user data, while AI agents installed malicious apps by following misconfigured llms.txt files. Mozilla used Anthropic’s Mythos to find 271 Firefox bugs in two months.",
     "title": "AI Security Incidents Dominate 2026",
     "why_it_matters": "These events show that AI can improve security testing but also create new attack vectors, so users and developers must be vigilant."
+  },
+  {
+    "category": "Industry and funding",
+    "decision": "publish",
+    "published": "2026-12-29T15:00:00+00:00",
+    "reason": "recap of many official Google announcements",
+    "source": "Google AI",
+    "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "status": "official",
+    "summary": "Google listed 60 major releases in 2026, covering new Gemini models, hardware like TPUs and Pixel phones, and updates to Gmail, Chrome, Maps, and other services.",
+    "title": "Google’s 60 biggest announcements of 2026",
+    "why_it_matters": "It shows how Google is expanding its AI and hardware offerings, giving users and developers a clear view of the tools and features that will be available next year."
   }
 ]
