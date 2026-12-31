@@ -4255,5 +4255,17 @@
     "summary": "Google listed 60 major releases in 2026, covering new Gemini models, hardware like TPUs and Pixel phones, and updates to Gmail, Chrome, Maps, and other services.",
     "title": "Google’s 60 biggest announcements of 2026",
     "why_it_matters": "It shows how Google is expanding its AI and hardware offerings, giving users and developers a clear view of the tools and features that will be available next year."
+  },
+  {
+    "category": "Tools and products",
+    "decision": "publish",
+    "published": "2026-12-30T00:00:00+00:00",
+    "reason": "New tool announced by Hugging Face",
+    "source": "Hugging Face",
+    "source_url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "status": "official",
+    "summary": "Hugging Face released Agentic Resource Discovery 1.0, a protocol that lets AI agents search for tools, skills, and datasets in a standard format. It also introduced Banyan, a discovery service that indexes over 125,000 public variables from sources like the SEC, World Bank, Eurostat, and US Census, and returns data records in the Open Knowledge Format so agents can fetch live numbers directly.",
+    "title": "Hugging Face launches Agentic Resource Discovery 1.0 and Banyan to help agents find open data",
+    "why_it_matters": "It lets AI agents locate and use up‑to‑date public data without hardcoding APIs, making it easier to build data‑driven applications."
   }
 ]
